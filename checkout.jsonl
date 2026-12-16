@@ -1,0 +1,3 @@
+{"trace":"checkout","id":"stock","parent":"api","service":"inventory","name":"reserve","start_us":10000,"end_us":65000}
+{"trace":"checkout","id":"api","service":"gateway","name":"checkout","start_us":0,"end_us":100000}
+{"trace":"checkout","id":"rates","parent":"api","service":"shipping","name":"quote","start_us":40000,"end_us":90000}
